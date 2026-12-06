@@ -1,0 +1,11 @@
+module top_module ( input a, input b, output out );
+    wire in1, in2, o1;
+    
+    
+    mod_a inst1(
+        .in1(a),
+        .in2(b),
+        .out(out)
+    );
+
+endmodule
